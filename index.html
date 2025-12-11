@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enkel Timeregistrering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🕒 Timeregistrering</h1>
+        
+        <p id="current-time"></p>
+
+        <div class="time-display">
+            <p>Starttid: <span id="start-time">--:--:--</span></p>
+            <p>Sluttid: <span id="end-time">--:--:--</span></p>
+            <p class="result">Totalt registrert tid: <span id="total-time">0t 0m 0s</span></p>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">START INNKLOKKING</button>
+            <button id="stop-btn" disabled>STOPP UTKLOKKING</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
